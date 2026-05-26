@@ -1,0 +1,49 @@
+# Python Environment and Compilation Files
+
+# Virtual Environment Folders
+# Ignore the environment where dependencies are installed
+venv/
+.venv/
+env/
+.env/
+
+# Byte-compiled / optimized / temporary files
+__pycache__/
+*.pyc
+*.pyd
+*.so
+
+# Python testing and debugging
+.pytest_cache/
+.coverage
+
+# Operating System and IDE Files
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Visual Studio Code
+.vscode/
+
+# Input DICOM data
+data/
+
+# NumPy N-dimensional array files (The 3D Volume Data)
+*.npy
+
+# Serialized/Cached Python objects (e.g., if saving the DicomVolume class)
+*.pkl
+*.pickle
+
+# Output Log files
+*.log
+
+# Application Build/Deployment Files
+
+# Executable files
+*.exe
+*.dmg
+*.app
